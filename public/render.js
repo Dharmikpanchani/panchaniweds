@@ -523,10 +523,14 @@
             ? '<span class="ry-cere-field ry-cere-field--time"><input type="time" data-edit-input="ceremonies.' + i + '.time" value="' + esc(c.time) + '" title="Time (optional)">' +
               '<button type="button" class="ry-cere-time-x" data-action="ceremony-time-remove" data-index="' + i + '" title="Remove the time" aria-label="Remove the time">&times;</button></span>'
             : '<span class="ry-cere-field ry-cere-field--time"><button type="button" class="ry-cere-time-add" data-action="ceremony-time-add" data-index="' + i + '">+ Add time</button></span>')
-        : '<div class="ryc-card__date-row"><span class="ryc-card__date">' + esc(RY.fmtDate(c.date, c.tithi)) + '</span></div>' +
-          (c.timeLabel
-            ? '<div class="ryc-card__time-row"><span class="ryc-card__time">' + esc(c.timeLabel) + '</span></div>'
-            : (RY.fmtTime(c.time) ? '<div class="ryc-card__time-row"><span class="ryc-card__time">' + esc(RY.fmtTime(c.time)) + '</span></div>' : ''))) +
+        : '<div class="ryc-card__date-row"><span class="ryc-card__date">' + esc(RY.fmtDate(c.date)) +
+          (c.tithi ? ' <span class="ryc-card__tithi">(' + esc(c.tithi) + ')</span>' : '') + '</span></div>' +
+          (function () {
+            const tTxt = c.timeLabel || RY.fmtTime(c.time) || '';
+            if (!tTxt) return '';
+            const cls = 'ryc-card__time' + (tTxt.length > 22 ? ' ryc-card__time--long' : '');
+            return '<div class="ryc-card__time-row"><span class="' + cls + '">' + esc(tTxt) + '</span></div>';
+          })()) +
       '</div>' +
       '</div></div></article>';
 

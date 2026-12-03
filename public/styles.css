@@ -127,12 +127,14 @@
 
 html {
   background-color: var(--royale-paper);
+  overflow-x: clip;
 }
 
 body {
   margin: 0;
   /* The positioning box for the page's motif below. */
   position: relative;
+  overflow-x: clip;
 }
 
 /* --- the page's pattern ------------------------------------------------ */
@@ -388,6 +390,7 @@ body::before {
   display: grid;
   place-items: center;
   justify-content: center;
+  overflow-x: clip;
   /* papercut's gap and section padding, plus room for the rolls, which
      overhang each sheet by half their height above and below. */
   gap: calc(clamp(48px, 8vw, 88px) + var(--roll-h));
@@ -439,6 +442,8 @@ body::before {
   left: 50%;
   height: 62%;
   width: auto;
+  max-width: 100vw;
+  object-fit: contain;
   transform: translate(-50%, -50%);
   pointer-events: none;
   user-select: none;
@@ -1069,6 +1074,7 @@ body::before {
     url("media/border_element_h.svg#svgView(viewBox(0,0,18.0385,20.0386);preserveAspectRatio(none))");
 
   position: relative;
+  overflow-x: clip;
   padding:
     calc(clamp(24px, 5vw, 72px) + var(--date-band)) 24px
     calc(clamp(48px, 9vw, 120px) + var(--date-band));
@@ -2261,8 +2267,8 @@ body::before {
   align-items: center;
   justify-content: flex-end;
   /* The design's gap between the name and the details below it. */
-  gap: clamp(8px, 3.8cqw, 16px);
-  padding: 0 4% 4%;
+  gap: clamp(8px, 3.6cqw, 15px);
+  padding: 0 4% 8.5%;
   text-align: center;
   color: var(--royale-ceremony-ink);
 }
@@ -2287,10 +2293,10 @@ body::before {
    fills its height and centres across it. */
 .ryc-card__art {
   position: absolute;
-  top: 8.5%;
+  top: 7.5%;
   left: 50%;
-  width: 70%;
-  height: 50%;
+  width: 78%;
+  height: 55.5%;
   object-fit: contain;
   transform: translateX(-50%);
   user-select: none;
@@ -2357,7 +2363,7 @@ body::before {
 .ryc-card__name {
   margin: 0;
   font-family: "Noto Serif Gujarati", "Tiro Devanagari Sanskrit", serif;
-  font-size: clamp(16px, 6.8cqw, 23px);
+  font-size: clamp(18px, 7.2cqw, 25px);
   font-weight: 700;
   line-height: 1.22;
   color: #4a081e;
@@ -2475,14 +2481,15 @@ body::before {
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  padding: 2px 12px;
+  text-align: center;
+  padding: 3px 14px;
   border-radius: 999px;
   background: linear-gradient(135deg, rgba(255, 248, 238, 0.95), rgba(254, 232, 200, 0.9));
   border: 1px solid rgba(198, 146, 20, 0.45);
   box-shadow: 0 1px 2px rgba(64, 8, 11, 0.06);
   font-family: "Noto Sans Gujarati", "Sora", sans-serif;
-  font-size: clamp(11.5px, 3.8cqw, 14px);
-  font-weight: 600;
+  font-size: clamp(12.5px, 4.2cqw, 15px);
+  font-weight: 700;
   color: #630a26;
   white-space: nowrap;
   opacity: 1;
@@ -2573,9 +2580,9 @@ body::before {
 
   .ryc-card__inner {
     position: absolute;
-    inset: 5.5% 10.5% 7%;
-    padding: 0 4px 6px;
-    gap: clamp(4px, 2.2cqw, 10px);
+    inset: 5% 10.5% 7.2%;
+    padding: 0 3px 4px;
+    gap: clamp(3px, 1.4cqw, 7px);
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -2586,26 +2593,39 @@ body::before {
   }
 
   .ryc-card__artwell {
-    inset: 0;
+    position: relative;
+    inset: auto;
+    clip-path: none;
+    flex: 1 1 0;
+    min-height: 0;
+    width: 100%;
+    padding-top: 7%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
   }
 
   .ryc-card__art {
-    top: 6.5%;
-    left: 50%;
-    width: 78%;
-    height: 47%;
-    transform: translateX(-50%);
+    position: static;
+    top: auto;
+    left: auto;
+    width: auto;
+    height: auto;
+    max-width: 82%;
+    max-height: 100%;
+    transform: none;
     object-fit: contain;
+    object-position: bottom center;
   }
 
   .ryc-card__photo {
-    --photo-h: 44%;
+    --photo-h: 43%;
   }
 
   .ryc-card__name {
-    font-size: clamp(12.5px, 6.2cqw, 17px) !important;
+    font-size: clamp(15.5px, 7.8cqw, 21px) !important;
     font-weight: 700;
-    line-height: 1.2;
+    line-height: 1.16;
     letter-spacing: -0.01em;
     color: var(--royale-ceremony-ink, #4a0d1e);
     text-shadow: 0 0.5px 1px rgba(255, 255, 255, 0.9);
@@ -2617,41 +2637,46 @@ body::before {
   }
 
   .ryc-card__foot {
-    gap: clamp(3px, 1.4cqw, 6px);
-    width: 100%;
-    display: flex;
-    flex-direction: column;
+    position: relative;
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
     align-items: center;
+    gap: clamp(2px, 1.2cqw, 5px);
+    width: 100%;
   }
 
-  .ryc-card__where {
-    gap: 3px;
-    justify-content: center;
-    align-items: center;
-    width: 100%;
-    display: flex;
-    padding: 0;
+  .ryc-card__where,
+  .ryc-card__when {
+    display: contents;
   }
 
   .ryc-card__venue {
-    font-size: clamp(8.2px, 4.2cqw, 13px) !important;
+    grid-column: 1 / -1;
+    grid-row: 1;
+    font-size: clamp(9.5px, 4.5cqw, 12.5px) !important;
     font-weight: 600;
-    line-height: 1.2;
-    letter-spacing: -0.015em;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    line-height: 1.22;
+    letter-spacing: -0.01em;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    word-break: break-word;
     margin: 0;
     color: #551d2c;
-    max-width: calc(100% - 22px);
+    max-width: 100%;
     text-align: center;
   }
 
   .ryc-card__map {
-    width: clamp(20px, 9.8cqw, 26px);
-    height: clamp(20px, 9.8cqw, 26px);
-    min-width: 20px;
-    border-radius: 5px;
+    grid-column: 1 / -1;
+    grid-row: 4;
+    justify-self: end;
+    align-self: center;
+    z-index: 2;
+    width: clamp(19px, 9cqw, 25px);
+    height: clamp(19px, 9cqw, 25px);
+    min-width: 19px;
+    border-radius: 6px;
     padding: 2.5px;
     display: inline-flex;
     align-items: center;
@@ -2662,45 +2687,56 @@ body::before {
   }
 
   .ryc-card__divider {
+    grid-column: 1 / -1;
+    grid-row: 2;
     height: 1px;
     width: 88%;
-    margin: clamp(2px, 1cqw, 4px) auto;
+    margin: clamp(1px, 0.8cqw, 3px) auto;
     background: linear-gradient(90deg, transparent, rgba(180, 140, 80, 0.6), transparent);
   }
 
-  .ryc-card__when {
-    gap: 3px;
+  .ryc-card__date-row {
+    grid-column: 1 / -1;
+    grid-row: 3;
     width: 100%;
     display: flex;
-    flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
     margin: 0 auto;
   }
 
-  .ryc-card__date-row,
   .ryc-card__time-row {
+    grid-column: 1 / -1;
+    grid-row: 4;
     width: 100%;
     display: flex;
     align-items: center;
     justify-content: center;
     text-align: center;
     margin: 0 auto;
+    padding-inline: 0;
+    box-sizing: border-box;
   }
 
   .ryc-card__date {
-    font-size: clamp(9px, 3.8cqw, 12.5px) !important;
+    font-size: clamp(9px, 4.1cqw, 12.2px) !important;
     font-weight: 600;
-    line-height: 1.25;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    line-height: 1.24;
+    white-space: normal;
+    overflow: visible;
+    text-overflow: clip;
+    word-break: break-word;
     letter-spacing: -0.01em;
     color: #4a1525;
     text-align: center;
     margin: 0 auto;
     max-width: 100%;
+  }
+
+  .ryc-card__tithi {
+    display: block;
+    margin-top: 1px;
   }
 
   .ryc-card__time {
@@ -2709,19 +2745,29 @@ body::before {
     justify-content: center !important;
     text-align: center !important;
     margin: 0 auto !important;
-    max-width: 96% !important;
+    max-width: calc(100% - 42px) !important;
     box-sizing: border-box !important;
-    font-size: clamp(7.8px, 3.2cqw, 11px) !important;
-    padding: 2.5px clamp(6px, 2.2cqw, 10px) !important;
-    border-radius: 999px;
+    font-size: clamp(9.5px, 4.8cqw, 13.5px) !important;
+    padding: 5.5px clamp(7px, 2.6cqw, 11px) 2.5px !important;
+    border-radius: 14px;
     white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
-    line-height: 1.25;
+    overflow: visible;
+    text-overflow: clip;
+    line-height: 1.15;
     background: #fcf1df;
-    border: 1px solid rgba(180, 140, 80, 0.5);
+    border: 1px solid rgba(180, 140, 80, 0.55);
     color: #7b1d36;
-    font-weight: 600;
+    font-weight: 700;
+  }
+
+  .ryc-card__time--long {
+    max-width: calc(100% - 48px) !important;
+    font-size: clamp(8.2px, 3.9cqw, 11px) !important;
+    padding: 4px clamp(6px, 2.2cqw, 10px) 2px !important;
+    border-radius: 10px;
+    white-space: normal;
+    line-height: 1.18;
+    text-wrap: balance;
   }
 }
 
@@ -2806,18 +2852,18 @@ body::before {
   }
 
   .ryc-card__inner {
-    inset: 5.5% 10.5% 6%;
-    padding: 0 2px 4px;
+    inset: 5% 10.5% 7%;
+    padding: 0 2px 3px;
     gap: 2px;
   }
 
   .ryc-card__name {
-    font-size: 11px !important;
+    font-size: 14px !important;
     line-height: 1.15;
   }
 
   .ryc-card__venue {
-    font-size: 8.2px !important;
+    font-size: 8.5px !important;
     letter-spacing: -0.02em;
   }
 
@@ -2827,12 +2873,17 @@ body::before {
   }
 
   .ryc-card__date {
-    font-size: 9px !important;
+    font-size: 8.5px !important;
   }
 
   .ryc-card__time {
-    font-size: 8.5px !important;
-    padding: 1.5px 5px;
+    font-size: 9px !important;
+    padding: 5px 6px 2px !important;
+  }
+
+  .ryc-card__time--long {
+    font-size: 7.5px !important;
+    padding: 3.5px 5px 1.5px !important;
   }
 }
 
@@ -2883,27 +2934,29 @@ body::before {
 
 @media (max-width: 699px) {
   .royale-outro picture {
-    min-height: clamp(560px, 82vh, 700px);
-    max-height: clamp(600px, 88vh, 740px);
+    min-height: 0;
+    max-height: none;
     overflow: hidden;
   }
 
   .royale-outro__image {
-    min-height: clamp(560px, 82vh, 700px);
-    max-height: clamp(600px, 88vh, 740px);
+    min-height: 0;
+    max-height: none;
     width: 100%;
+    height: auto;
     object-fit: cover;
     object-position: center bottom;
   }
 
   .royale-outro__easel {
-    min-height: clamp(540px, 80vh, 680px);
-    max-height: clamp(580px, 86vh, 720px);
-    width: min(98vw, 450px);
+    min-height: 0;
+    max-height: none;
+    width: min(100%, 480px);
+    height: auto;
     left: 50%;
     transform: translateX(-50%);
     aspect-ratio: 940 / 1672;
-    background: url("media/easel.webp") center bottom / contain no-repeat;
+    background: url("media/easel.webp") center bottom / 100% 100% no-repeat;
   }
 }
 
@@ -2940,8 +2993,8 @@ body::before {
 .royale-outro__names,
 .royale-outro__line {
   margin: 0;
-  font-family: var(--font-names);
-  font-style: italic;
+  font-family: "Noto Serif Gujarati", "Tiro Devanagari Sanskrit", serif;
+  font-style: normal;
   /* The phone board is narrow enough to wrap both lines; even them out
      rather than leave "to Us" alone on the last one. */
   text-wrap: balance;
@@ -2960,30 +3013,30 @@ body::before {
 
 @media (max-width: 699px) {
   .royale-outro__board {
-    top: 44.5%;
-    width: 46%;
+    top: 44.8%;
+    width: 36.5%;
     max-width: 100%;
-    padding: 0 4px;
+    padding: 0 2px;
     box-sizing: border-box;
   }
 
   .royale-outro__shloka {
-    font-size: clamp(10px, 2.8cqw, 13px) !important;
+    font-size: clamp(9.5px, 2.55cqw, 12px) !important;
     font-weight: 700;
     color: #7f1038;
-    margin: 0 0 clamp(2px, 0.8cqw, 5px) !important;
-    letter-spacing: 0.04em;
+    margin: 0 0 clamp(2px, 0.7cqw, 4px) !important;
+    letter-spacing: 0.03em;
     white-space: nowrap;
   }
 
   .royale-outro__names {
-    font-size: clamp(11.5px, 3.4cqw, 15px) !important;
+    font-size: clamp(11.5px, 3.25cqw, 15.5px) !important;
     font-weight: 700;
     white-space: normal;
     text-wrap: balance;
     word-break: keep-all;
     line-height: 1.25;
-    margin-bottom: 0.2em;
+    margin-bottom: 0.15em;
     color: #5a0927;
   }
 
@@ -2993,17 +3046,19 @@ body::before {
     font-size: 9px;
     line-height: 1;
     color: #b8860b;
-    margin: clamp(2px, 0.8cqw, 5px) auto;
+    margin: clamp(2px, 0.7cqw, 4px) auto;
     opacity: 0.85;
   }
 
   .royale-outro__line {
-    font-size: clamp(8px, 2.15cqw, 10.5px) !important;
-    line-height: 1.4;
+    font-size: clamp(8.5px, 2.25cqw, 10.6px) !important;
+    font-weight: 500;
+    line-height: 1.48;
     color: #4a0217;
     white-space: normal;
     text-wrap: balance;
-    word-break: keep-all;
+    word-break: normal;
+    overflow-wrap: break-word;
     margin: 0 auto;
   }
 }
@@ -3011,18 +3066,19 @@ body::before {
 @media (min-width: 700px) {
   .royale-outro__board {
     top: 40%;
-    width: 33%;
+    width: 31%;
   }
 
   /* Down by the same 31/38 the board itself came in, so the writing keeps
      its measure on the narrower panel. */
   .royale-outro__names {
-    font-size: clamp(14px, 1.8cqw, 22px);
+    font-size: clamp(14px, 1.7cqw, 22px);
+    font-weight: 700;
   }
 
   .royale-outro__line {
-    font-size: clamp(10.5px, 1.05cqw, 14px);
-    line-height: 1.45;
+    font-size: clamp(10.5px, 1cqw, 13.5px);
+    line-height: 1.5;
   }
 }
 
@@ -5835,4 +5891,27 @@ body::before {
 
 .ry-notif-close:hover {
   color: #ffd778;
+}
+
+@media (max-width: 360px) {
+  .ry-notification-banner {
+    width: calc(100% - 16px);
+  }
+  .ry-notif-content {
+    gap: 8px;
+    padding: 8px 10px;
+  }
+  .ry-notif-icon {
+    font-size: 20px;
+  }
+  .ry-notif-title {
+    font-size: 12px;
+  }
+  .ry-notif-sub {
+    font-size: 10.5px;
+  }
+  .ry-notif-btn {
+    padding: 6px 10px;
+    font-size: 11px;
+  }
 }
