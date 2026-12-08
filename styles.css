@@ -691,6 +691,7 @@ body::before {
 
 .royale-family-item--full {
   grid-column: 1 / -1;
+  flex-basis: 100%;
   text-align: center;
 }
 
