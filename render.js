@@ -665,7 +665,10 @@
     const lunvantiBox = $('ryLunvantiGrid');
     const lunvantiNames = (cfg.note && cfg.note.lunvanti) || [];
     if (lunvantiBox && lunvantiNames.length) {
-      lunvantiBox.innerHTML = lunvantiNames.map(function (n) { return '<p class="royale-family-item">' + esc(n) + '</p>'; }).join('');
+      lunvantiBox.innerHTML = lunvantiNames.map(function (n, idx) {
+        const isLastOdd = (idx === lunvantiNames.length - 1) && (lunvantiNames.length % 2 === 1);
+        return '<p class="royale-family-item' + (isLastOdd ? ' royale-family-item--full' : '') + '">' + esc(n) + '</p>';
+      }).join('');
     }
 
     const mosalBox = $('ryMosalGrid');

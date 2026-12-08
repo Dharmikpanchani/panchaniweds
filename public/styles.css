@@ -689,6 +689,11 @@ body::before {
   letter-spacing: 0.5px;
 }
 
+.royale-family-item--full {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
 .royale-family-flex {
   display: flex;
   flex-wrap: wrap;
