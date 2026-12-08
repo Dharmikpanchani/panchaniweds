@@ -2506,7 +2506,7 @@ body::before {
   align-items: center;
   justify-content: center;
   text-align: center;
-  margin-top: 2px;
+  margin-top: 5px;
 }
 
 .ryc-card__host {
@@ -2770,7 +2770,7 @@ body::before {
     max-width: calc(100% - 42px) !important;
     box-sizing: border-box !important;
     font-size: clamp(9.5px, 4.8cqw, 13.5px) !important;
-    padding: 5.5px clamp(7px, 2.6cqw, 11px) 2.5px !important;
+    padding: 5.5px clamp(7px, 2.6cqw, 11px) 5px !important;
     border-radius: 14px;
     white-space: nowrap;
     overflow: visible;
@@ -2785,7 +2785,7 @@ body::before {
   .ryc-card__time--long {
     max-width: calc(100% - 48px) !important;
     font-size: clamp(8.2px, 3.9cqw, 11px) !important;
-    padding: 4px clamp(6px, 2.2cqw, 10px) 2px !important;
+    padding: 4px clamp(6px, 2.2cqw, 10px) 5px !important;
     border-radius: 10px;
     white-space: normal;
     line-height: 1.18;
@@ -2793,7 +2793,7 @@ body::before {
   }
 
   .ryc-card__host-row {
-    margin-top: 1px;
+    margin-top: 5px;
   }
 
   .ryc-card__host {
