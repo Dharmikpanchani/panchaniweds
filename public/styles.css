@@ -2795,6 +2795,7 @@ body::before {
 
   .ryc-card__host-row {
     margin-top: 5px;
+    padding-bottom: 5px;
   }
 
   .ryc-card__host {
