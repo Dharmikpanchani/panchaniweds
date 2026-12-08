@@ -142,6 +142,7 @@
   // Create UI prompt banner if user hasn't enabled notifications yet
   function createNotificationBanner() {
     if (document.getElementById('ryNotificationBanner')) return;
+    if (sessionStorage.getItem('ry_notif_dismissed')) return;
     if (!('Notification' in window)) return;
     if (Notification.permission === 'granted' || Notification.permission === 'denied') return;
 
