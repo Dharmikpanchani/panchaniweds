@@ -2495,6 +2495,23 @@ body::before {
   opacity: 1;
 }
 
+.ryc-card__host-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 2px;
+}
+
+.ryc-card__host {
+  font-family: "Noto Serif Gujarati", serif;
+  font-size: clamp(11.5px, 3.9cqw, 14px);
+  font-weight: 600;
+  color: #7b1d36;
+  white-space: nowrap;
+}
+
 /* Each card rises into place the first time it is reached, the way the
    scrolls above unroll as they are met. app.js arms the cards (nothing here
    hides them on its own, so with no script or with reduced motion they
@@ -2768,6 +2785,17 @@ body::before {
     white-space: normal;
     line-height: 1.18;
     text-wrap: balance;
+  }
+
+  .ryc-card__host-row {
+    margin-top: 1px;
+  }
+
+  .ryc-card__host {
+    font-size: clamp(8.8px, 3.8cqw, 11.5px) !important;
+    line-height: 1.2;
+    max-width: calc(100% - 36px);
+    white-space: normal;
   }
 }
 

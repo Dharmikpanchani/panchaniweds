@@ -530,7 +530,10 @@
             if (!tTxt) return '';
             const cls = 'ryc-card__time' + (tTxt.length > 22 ? ' ryc-card__time--long' : '');
             return '<div class="ryc-card__time-row"><span class="' + cls + '">' + esc(tTxt) + '</span></div>';
-          })()) +
+          })() +
+          (c.host
+            ? '<div class="ryc-card__host-row"><span class="ryc-card__host">' + esc(c.host) + '</span></div>'
+            : '')) +
       '</div>' +
       '</div></div></article>';
 

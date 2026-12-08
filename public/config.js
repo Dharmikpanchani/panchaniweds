@@ -276,12 +276,12 @@
     // template folder; the dates are absolute (the editor re-spaces them when
     // the wedding date moves).
     ceremonies: [
-      { name: 'મીંઢળ', art: 'media/haldi.webp', date: '2027-01-27', time: '21:00', timeLabel: 'રાત્રે ૦૯:૦૦ કલાકે', tithi: 'પોષ વદ ૬ ને બુધવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
-      { name: 'મંડપ મુહૂર્ત', art: 'media/ring_ceremony.webp', date: '2027-01-28', time: '07:00', timeLabel: 'સવારે ૦૭:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
-      { name: 'સ્વરૂચિ ભોજન', art: 'media/reception.webp', date: '2027-01-28', time: '11:00', timeLabel: 'બપોરે ૧૧:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
-      { name: 'દાંડીયા રાસ', art: 'media/sangeet.webp', date: '2027-01-28', time: '21:00', timeLabel: 'રાત્રે ૦૯:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
-      { name: 'જાન પ્રસ્થાન', art: 'media/ceremony_ring.webp', date: '2027-01-29', time: '08:00', timeLabel: 'સવારે શેડુભાર મુકામે પ્રસ્થાન કરશે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન થી શેડુભાર', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
-      { name: 'શુભ લગ્ન વિધિ (હસ્તમેળાપ)', art: 'media/vivaah.webp', date: '2027-01-29', time: '12:05', timeLabel: 'બપોરે ૧૨:૦૫ કલાકે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'લગ્ન સ્થળ: શેડુભાર', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
+      { name: 'ગીત', art: 'media/haldi.webp', date: '2027-01-27', time: '21:00', timeLabel: 'રાત્રે ૦૯:૦૦ કલાકે', tithi: 'પોષ વદ ૬ ને બુધવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'રમીલાબેન મગનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'મંડપ મુહૂર્ત', art: 'media/ring_ceremony.webp', date: '2027-01-28', time: '07:00', timeLabel: 'સવારે ૦૭:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'લલીતાબેન મુકેશભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'સ્વરૂચિ ભોજન', art: 'media/reception.webp', date: '2027-01-28', time: '11:00', timeLabel: 'બપોરે ૧૧:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'ઇલાબેન હિંમતભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'દાંડીયા રાસ', art: 'media/sangeet.webp', date: '2027-01-28', time: '21:00', timeLabel: 'રાત્રે ૦૯:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'કુ. હેમાંગી પાંચાણી', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'જાન પ્રસ્થાન', art: 'media/ceremony_ring.webp', date: '2027-01-29', time: '08:00', timeLabel: 'સવારે શેડુભાર મુકામે પ્રસ્થાન કરશે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન થી શેડુભાર', host: 'પુષ્પાબેન નીતીનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
+      { name: 'શુભ લગ્ન વિધિ (હસ્તમેળાપ)', art: 'media/vivaah.webp', date: '2027-01-29', time: '12:05', timeLabel: 'બપોરે ૧૨:૦૫ કલાકે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'લગ્ન સ્થળ: શેડુભાર', host: 'લલીતાબેન મુકેશભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
     ],
 
     compliments: {
@@ -350,7 +350,9 @@
         'શ્રી જીતભાઈ શ્રીધરભાઈ પાંચાણી',
         'શ્રી દિવ્યેશભાઈ પરેશભાઈ પાંચાણી',
         'શ્રી વિરાજભાઈ વિપુલભાઈ પાંચાણી',
-        'શ્રી પ્રિન્સ નીતિનભાઈ પાંચાણી',
+        'કુ. હેમાંગી મુકેશભાઈ પાંચાણી',
+        'કુ. મનસ્વી અલ્પેશભાઈ પાંચાણી',
+        'કુ. ક્રિષા નીતીનભાઈ પાંચાણી',
       ],
       bhanejLead: ':: ભાણેજ પક્ષ ::',
       bhanej: [
@@ -375,7 +377,9 @@
         'શ્રી જીતભાઈ શ્રીધરભાઈ પાંચાણી',
         'શ્રી દિવ્યેશભાઈ પરેશભાઈ પાંચાણી',
         'શ્રી વિરાજભાઈ વિપુલભાઈ પાંચાણી',
-        'શ્રી પ્રિન્સ નીતિનભાઈ પાંચાણી',
+        'કુ. હેમાંગી મુકેશભાઈ પાંચાણી',
+        'કુ. મનસ્વી અલ્પેશભાઈ પાંચાણી',
+        'કુ. ક્રિષા નીતીનભાઈ પાંચાણી',
       ],
       familyRight: [
         'શ્રી દિપેશ કૌશીકકુમાર પટેલ',
@@ -392,15 +396,15 @@
     tahukoCard: {
       enabled: true,
       tahukoLead: ':: ટહુકો ::',
-      tahukoPoem: 'એક મીઠા પ્રસંગનું અમૂલ્ય આમંત્રણ લઈને આવ્યા છીએ,\nપ્રેમ અને લાગણીના સ્નેહભર્યા ભાવ લઈને આવ્યા છીએ.\n\nઆમ તો કંકોત્રી દ્વારા આમંત્રણ આપીએ છીએ,\nપણ આપને રૂબરૂ મળીને ભાવભેર તેડવા આવ્યા છીએ.',
+      tahukoPoem: 'આંગણે આનંદના દીવડા પ્રગટ્યા છે,\nહૈયામાં હરખના હિલોળા ઊઠ્યા છે.\n\nશરણાઈના સૂર અને મંગળગીતો ગુંજશે,\nસ્નેહીજનોના આગમનથી આંગણું શોભશે.\n\nઆ શુભ પ્રસંગે પધારવા વિનંતી કરીએ છીએ,\nઆપના આશીર્વાદની અપેક્ષા રાખીએ છીએ.',
       tahukoNames: ['હેમાંગી', 'ક્રિષ્ના', 'તૃપ્તિ', 'શ્રુતિ', 'આયુષી'],
       avsarLead: 'અવસરનું આંગણું',
       nimantrakLead: ':: નિમંત્રક ::',
       nimantrakHost: 'શ્રી મુકેશભાઈ જેરામભાઈ પાંચાણી',
-      nimantrakCo: '',
+      nimantrakCo: 'શ્રી મગનભાઈ જેરામભાઈ પાંચાણી',
       nimantrakAddress: 'મુ. રસનાળ, વાયા ઢસા, તા. ગઢડા (સ્વા.), જી. બોટાદ.',
       nimantrakMapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394',
-      nimantrakPhones: ['૯૯૭૮૨ ૨૭૫૪૦', '૯૪૨૭૩ ૫૨૭૯૧'],
+      nimantrakPhones: ['૯૯૭૮૨ ૨૭૫૪૦', '૮૭૮૦૦ ૨૨૦૭૬'],
       shubhLagnaSthalLead: '॥ શુભ લગ્ન સ્થળ ॥',
       shubhLagnaSthalHost: 'શ્રી પ્રવિણભાઈ કડવાભાઈ બાબરીયા',
       shubhLagnaSthal: 'મુ. શેડુભાર',
