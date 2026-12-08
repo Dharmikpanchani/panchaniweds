@@ -19,6 +19,14 @@
 
   var opened = false;
   var animFrameId = null;
+  var autoOpenTimer = null;
+
+  function clearAutoOpenTimer() {
+    if (autoOpenTimer) {
+      clearTimeout(autoOpenTimer);
+      autoOpenTimer = null;
+    }
+  }
 
   // Direct user tap on the button opens the gate immediately and starts music
   function handleDirectOpen(e) {
@@ -27,6 +35,7 @@
     }
     if (opened) return;
     opened = true;
+    clearAutoOpenTimer();
     if (animFrameId) cancelAnimationFrame(animFrameId);
 
     // Immediate tactile press & magical celebratory burst
@@ -162,6 +171,7 @@
   function onUserOpen() {
     if (opened) return;
     opened = true;
+    clearAutoOpenTimer();
     if (animFrameId) cancelAnimationFrame(animFrameId);
     char.classList.remove('is-walking', 'is-tapping');
     char.classList.add('is-celebrating');
@@ -284,7 +294,16 @@
     char.classList.remove('is-walking');
     if (bubbleText) bubbleText.textContent = 'સંગીત સાથે પત્રિકા ખોલો! 🎵👇';
     cue.classList.add('is-inviting');
-    // Waiting for the guest to tap "શુભ નિમંત્રણ પત્રિકા ખોલો" - NO automatic opening!
+  }
+
+  // Auto-open the gate after 1 minute if the user has not tapped/opened it yet
+  function scheduleAutoOpen() {
+    clearAutoOpenTimer();
+    autoOpenTimer = window.setTimeout(function () {
+      if (!opened && !root.classList.contains('is-open')) {
+        handleDirectOpen();
+      }
+    }, 60000);
   }
 
   // Handle mobile screen orientation change or resize
@@ -298,6 +317,7 @@
 
   // Start sequence once layout & fonts are ready
   function initSequence() {
+    scheduleAutoOpen();
     if (document.fonts && document.fonts.ready) {
       document.fonts.ready.then(function () {
         window.setTimeout(startWalkingSequence, 350);
