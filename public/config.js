@@ -267,7 +267,7 @@
     // belongs to a host (see galleryFilled in render.js), so their guests
     // still only ever see the frames that have a picture in them.
     gallery: {
-      enabled: true,
+      enabled: false,
       // GALLERY_STARTERS, cut to suit who is looking - see the note above it.
       items: GALLERY_STARTERS.slice(0, mode === 'edit' ? 3 : GALLERY_STARTERS.length),
     },
