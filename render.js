@@ -666,15 +666,20 @@
     const lunvantiNames = (cfg.note && cfg.note.lunvanti) || [];
     if (lunvantiBox && lunvantiNames.length) {
       lunvantiBox.innerHTML = lunvantiNames.map(function (n, idx) {
-        const isLastOdd = (idx === lunvantiNames.length - 1) && (lunvantiNames.length % 2 === 1);
-        return '<p class="royale-family-item' + (isLastOdd ? ' royale-family-item--full' : '') + '">' + esc(n) + '</p>';
+        const isFirstOdd = (idx === 0) && (lunvantiNames.length % 2 === 1);
+        return '<p class="royale-family-item' + (isFirstOdd ? ' royale-family-item--full' : '') + '">' + esc(n) + '</p>';
       }).join('');
     }
 
     const mosalBox = $('ryMosalGrid');
     const mosalNames = (cfg.note && cfg.note.mosal) || [];
     if (mosalBox && mosalNames.length) {
-      mosalBox.innerHTML = mosalNames.map(function (n) { return '<p class="royale-family-item">' + esc(n) + '</p>'; }).join('');
+      const mHalf = Math.ceil(mosalNames.length / 2);
+      const mCol1 = mosalNames.slice(0, mHalf);
+      const mCol2 = mosalNames.slice(mHalf);
+      mosalBox.innerHTML =
+        '<div class="royale-family-col">' + mCol1.map(function (n) { return '<p class="royale-family-item">' + esc(n) + '</p>'; }).join('') + '</div>' +
+        '<div class="royale-family-col">' + mCol2.map(function (n) { return '<p class="royale-family-item">' + esc(n) + '</p>'; }).join('') + '</div>';
     }
   }
 
