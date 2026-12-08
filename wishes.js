@@ -46,12 +46,7 @@
     e.preventDefault();
 
     var nameInput = document.getElementById('wishName');
-    var phoneInput = document.getElementById('wishPhone');
-    var msgInput = document.getElementById('wishMessage');
-
     var name = (nameInput && nameInput.value || '').trim();
-    var phone = (phoneInput && phoneInput.value || '').trim();
-    var message = (msgInput && msgInput.value || '').trim();
 
     // Validation in pure Gujarati
     if (!name) {
@@ -60,24 +55,13 @@
       return;
     }
 
-    var cleanPhone = phone.replace(/\D/g, '');
-    if (!cleanPhone || cleanPhone.length < 10) {
-      alert('કૃપા કરીને ૧૦ આંકડાનો સાચો મોબાઈલ નંબર લખો.');
-      if (phoneInput) phoneInput.focus();
-      return;
-    }
-
-    if (!message) {
-      alert('કૃપા કરીને નવદંપતી માટે આપનો શુભેચ્છા અને આશીર્વાદ સંદેશ લખો.');
-      if (msgInput) msgInput.focus();
-      return;
-    }
+    var message = 'OK — આ ડિજિટલ આમંત્રણ કાર્ડ વાંચી હાજરી કન્ફર્મ કરી છે.';
 
     // Set loading state
     btn.disabled = true;
-    if (btnText) btnText.textContent = 'આશીર્વાદ મોકલાઈ રહ્યા છે… 📩';
+    if (btnText) btnText.textContent = 'OK કન્ફર્મ થઈ રહ્યું છે… ⏳';
 
-    // Comprehensive template parameters matching any EmailJS template (Contact Us or Custom)
+    // Comprehensive template parameters matching any EmailJS template
     var templateParams = {
       name: name,
       from_name: name,
@@ -89,15 +73,11 @@
       from_email: 'wedding-wishes@dharmikpanchani.com',
       user_email: RECIPIENT_EMAIL,
       reply_to: RECIPIENT_EMAIL,
-      phone: cleanPhone,
-      number: cleanPhone,
-      contact_number: cleanPhone,
-      mobile: cleanPhone,
       message: message,
       user_message: message,
-      message_html: message.replace(/\n/g, '<br>'),
-      subject: 'શુભ લગ્ન શુભેચ્છા અને આશીર્વાદ સંદેશ (ધાર્મિક & નિશા)',
-      title: 'પાંચાણી પરિવાર શુભ વિવાહ - આશીર્વાદ સંદેશ',
+      message_html: message,
+      subject: 'લગ્ન આમંત્રણ OK કન્ફર્મેશન — ' + name + ' (ધાર્મિક & નિશા)',
+      title: 'પાંચાણી પરિવાર શુભ વિવાહ - OK કન્ફર્મેશન',
       address: 'પાંચાણી પરિવાર રોયલ વેડિંગ (Panchani Royal Wedding)',
       event: 'ચિ. ધાર્મિક અને ચિ. નિશા શુભ વિવાહ પ્રસંગ'
     };
@@ -112,7 +92,7 @@
       }
       if (successMsg) {
         successMsg.textContent =
-          'ધન્યવાદ, ' + name + '! આપના સ્નેહભર્યા આશીર્વાદ ધાર્મિક અને નિશા તથા પાંચાણી પરિવાર સુધી પહોંચી ગયા છે. આપનો ખૂબ ખૂબ આભાર!';
+          'ધન્યવાદ, ' + name + '! આપની OK કન્ફર્મેશન ધાર્મિક અને નિશા તથા પાંચાણી પરિવાર સુધી પહોંચી ગઈ છે. શુભ પ્રસંગે આપની પધરામણીની અમે સહર્ષ પ્રતિક્ષા કરીએ છીએ!';
       }
 
       // Save locally in localStorage as a backup
@@ -120,8 +100,8 @@
         var existing = JSON.parse(localStorage.getItem('panchani_wishes') || '[]');
         existing.push({
           name: name,
-          phone: cleanPhone,
           message: message,
+          confirmedOk: true,
           date: new Date().toISOString()
         });
         localStorage.setItem('panchani_wishes', JSON.stringify(existing));
@@ -145,7 +125,6 @@
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           name: name,
-          phone: cleanPhone,
           message: message,
         }),
       })
@@ -159,8 +138,8 @@
         })
         .catch(function () {
           btn.disabled = false;
-          if (btnText) btnText.textContent = 'શુભેચ્છા અને આશીર્વાદ મોકલો ✦';
-          alert('માફ કરશો, સંદેશ મોકલવામાં સમસ્યા આવી. કૃપા કરીને થોડીવાર પછી ફરી પ્રયાસ કરો.');
+          if (btnText) btnText.textContent = 'OK — કન્ફર્મ કરો';
+          alert('માફ કરશો, OK કન્ફર્મ કરવામાં સમસ્યા આવી. કૃપા કરીને થોડીવાર પછી ફરી પ્રયાસ કરો.');
         });
     }
 
@@ -171,7 +150,7 @@
           fetch('/api/send-wish', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ name: name, phone: cleanPhone, message: message }),
+            body: JSON.stringify({ name: name, message: message }),
           }).catch(function () { });
           onSuccess();
         })
@@ -195,7 +174,7 @@
             fetch('/api/send-wish', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({ name: name, phone: cleanPhone, message: message }),
+              body: JSON.stringify({ name: name, message: message }),
             }).catch(function () { });
             onSuccess();
           } else {

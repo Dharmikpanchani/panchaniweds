@@ -350,6 +350,201 @@
         <span class="royale-couple__shloka">॥ મંગલમ્ ભગવાન વિષ્ણુઃ, મંગલમ્ ગરુડધ્વજઃ । મંગલમ્ પુંડરીકાક્ષઃ, મંગલાય તનો હરિઃ ॥</span>
     </div>
 
+    <!-- The ceremonies, on the arched cards of media/ceremony_card.svg: one
+         under the other on a phone, three across on a desktop. ceremonies.js
+         fills each date and time from the same wedding date the reveal below
+         uses, moved by the offsets below. -->
+    <!-- The shape of a ceremony card's cream panel, in 0-1 units so it scales
+         with the card: what keeps each illustration inside the arch (see
+         .ryc-card__artwell in styles.css). -->
+    <svg class="ryc-defs" aria-hidden="true" focusable="false" width="0" height="0">
+        <defs>
+            <clipPath id="ryCeremonyPanel" clipPathUnits="objectBoundingBox">
+                <path
+                    d="M0.50047 0.0716 C0.5067 0.07833 0.52707 0.09459 0.55866 0.10578 C0.58899 0.11652 0.59364 0.14244 0.59213 0.15549 H0.59352 C0.65435 0.15549 0.70366 0.19235 0.70366 0.23782 C0.70366 0.24823 0.70107 0.25819 0.69635 0.26736 C0.78331 0.26859 0.85329 0.32166 0.85329 0.38695 C0.85329 0.40617 0.84722 0.42434 0.83644 0.44043 C0.87135 0.45545 0.89485 0.48361 0.89485 0.51588 V0.91356 H0.10515 V0.51588 C0.10515 0.48361 0.12865 0.45545 0.16356 0.44043 C0.15278 0.42434 0.14671 0.40617 0.14671 0.38695 C0.14671 0.32166 0.21669 0.26859 0.30364 0.26736 C0.29893 0.25819 0.29634 0.24823 0.29634 0.23782 C0.29634 0.19235 0.34565 0.15549 0.40648 0.15549 H0.40882 C0.4073 0.14244 0.41195 0.11652 0.44228 0.10578 C0.47387 0.09459 0.49423 0.07833 0.50047 0.0716 Z" />
+            </clipPath>
+        </defs>
+    </svg>
+
+    <section class="royale-ceremonies" id="ceremonies" aria-label="Ceremonies">
+        <img class="ry-tear ry-tear--top" src="media/section_divider.svg" alt="" aria-hidden="true" loading="lazy"
+            decoding="async">
+        <h2 class="ryc-title">॥ માંગલિક પ્રસંગોત્સવ ॥</h2>
+
+        <div class="ryc-grid">
+            <article class="ryc-card" data-offset="-2" data-time="20:00">
+                <div class="ryc-card__inner">
+                    <div class="ryc-card__artwell">
+                        <img class="ryc-card__art" src="media/haldi.webp" alt="" aria-hidden="true"
+                            loading="lazy" decoding="async">
+                    </div>
+                    <h3 class="ryc-card__name">ગીત</h3>
+                    <div class="ryc-card__foot">
+                        <div class="ryc-card__where">
+                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ</p>
+                            <a class="ryc-card__map"
+                                href="https://www.google.com/maps/search/?api=1&query=21.828735,71.482394"
+                                target="_blank" rel="noopener" aria-label="Geet venue on the map">
+                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                            </a>
+                        </div>
+                        <div class="ryc-card__when">
+                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>બુધવાર, ૨૭ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૬ ને બુધવાર)</span></span></div>
+                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>રાત્રે ૦૮:૦૦ કલાકે</span></div>
+                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. રમીલાબેન મગનભાઈ</span></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+
+            <article class="ryc-card" data-offset="-1" data-time="06:00">
+                <div class="ryc-card__inner">
+                    <div class="ryc-card__artwell">
+                        <img class="ryc-card__art" src="media/ring_ceremony.webp" alt="" aria-hidden="true" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="ryc-card__name">મંડપ મુહૂર્ત</h3>
+                    <div class="ryc-card__foot">
+                        <div class="ryc-card__where">
+                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ</p>
+                            <a class="ryc-card__map"
+                                href="https://www.google.com/maps/search/?api=1&query=21.828735,71.482394"
+                                target="_blank" rel="noopener" aria-label="Mandap Muhurt venue on the map">
+                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                            </a>
+                        </div>
+                        <div class="ryc-card__when">
+                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>ગુરુવાર, ૨૮ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૭ ને ગુરૂવાર)</span></span></div>
+                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>સવારે ૦૬:૦૦ કલાકે</span></div>
+                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. લલીતાબેન મુકેશભાઈ</span></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+
+            <article class="ryc-card" data-offset="-1" data-time="11:00">
+                <div class="ryc-card__inner">
+                    <div class="ryc-card__artwell">
+                        <img class="ryc-card__art" src="media/reception.webp" alt="" aria-hidden="true" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="ryc-card__name">સ્વરૂચિ ભોજન</h3>
+                    <div class="ryc-card__foot">
+                        <div class="ryc-card__where">
+                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ</p>
+                            <a class="ryc-card__map"
+                                href="https://www.google.com/maps/search/?api=1&query=21.828735,71.482394"
+                                target="_blank" rel="noopener" aria-label="Bhojan venue on the map">
+                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                            </a>
+                        </div>
+                        <div class="ryc-card__when">
+                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>ગુરુવાર, ૨૮ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૭ ને ગુરૂવાર)</span></span></div>
+                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>બપોરે ૧૧:૦૦ કલાકે</span></div>
+                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. ઇલાબેન હિંમતભાઈ</span></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <img class="ryc-divider ryc-divider--row" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy"
+                decoding="async">
+
+            <article class="ryc-card" data-offset="-1" data-time="21:00">
+                <div class="ryc-card__inner">
+                    <div class="ryc-card__artwell">
+                        <img class="ryc-card__art" src="media/sangeet.webp" alt="" aria-hidden="true" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="ryc-card__name">દાંડીયા રાસ</h3>
+                    <div class="ryc-card__foot">
+                        <div class="ryc-card__where">
+                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ</p>
+                            <a class="ryc-card__map"
+                                href="https://www.google.com/maps/search/?api=1&query=21.828735,71.482394"
+                                target="_blank" rel="noopener" aria-label="Dandiya Raas venue on the map">
+                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                            </a>
+                        </div>
+                        <div class="ryc-card__when">
+                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>ગુરુવાર, ૨૮ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૭ ને ગુરૂવાર)</span></span></div>
+                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>રાત્રે ૦૯:૦૦ કલાકે</span></div>
+                            <div class="ryc-card__host-row"><span class="ryc-card__host">કુ. હેમાંગી પાંચાણી</span></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+
+            <article class="ryc-card" data-offset="0" data-time="06:00">
+                <div class="ryc-card__inner">
+                    <div class="ryc-card__artwell">
+                        <img class="ryc-card__art" src="media/ceremony_ring.webp" alt="" aria-hidden="true" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="ryc-card__name">જાન પ્રસ્થાન</h3>
+                    <div class="ryc-card__foot">
+                        <div class="ryc-card__where">
+                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન થી શેડુભાર</p>
+                            <a class="ryc-card__map"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=Shedubhar"
+                                target="_blank" rel="noopener" aria-label="Jaan Prasthan venue on the map">
+                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                            </a>
+                        </div>
+                        <div class="ryc-card__when">
+                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>શુક્રવાર, ૨૯ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૮ ને શુક્રવાર)</span></span></div>
+                            <div class="ryc-card__time-row"><span class="ryc-card__time ryc-card__time--long" data-time>વહેલી સવારે ૦૬:૦૦ કલાકે શેડુભાર મુકામે પ્રસ્થાન કરશે</span></div>
+                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. પુષ્પાબેન નીતીનભાઈ</span></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+
+            <article class="ryc-card" data-offset="0" data-time="12:05">
+                <div class="ryc-card__inner">
+                    <div class="ryc-card__artwell">
+                        <img class="ryc-card__art" src="media/vivaah.webp" alt="" aria-hidden="true" loading="lazy"
+                            decoding="async">
+                    </div>
+                    <h3 class="ryc-card__name">શુભ લગ્ન વિધિ (હસ્તમેળાપ)</h3>
+                    <div class="ryc-card__foot">
+                        <div class="ryc-card__where">
+                            <p class="ryc-card__venue">લગ્ન સ્થળ: શેડુભાર</p>
+                            <a class="ryc-card__map"
+                                href="https://www.google.com/maps/search/?api=1&amp;query=Shedubhar"
+                                target="_blank" rel="noopener" aria-label="Vivaah venue on the map">
+                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
+                            </a>
+                        </div>
+                        <div class="ryc-card__when">
+                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>શુક્રવાર, ૨૯ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૮ ને શુક્રવાર)</span></span></div>
+                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>બપોરે ૧૨:૦૫ કલાકે</span></div>
+                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. લલીતાબેન મુકેશભાઈ</span></div>
+                        </div>
+                    </div>
+                </div>
+            </article>
+
+            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
+        </div>
+
+
+
+        <!-- The torn band across the foot of the section: its solid middle
+             sits on the section's own bottom edge, so the tear bites into
+             the maroon above and into the cream below. -->
+        <img class="ry-tear ry-tear--bottom" src="media/section_divider.svg" alt="" aria-hidden="true" loading="lazy"
+            decoding="async">
+    </section>
+
     <!-- The families, each on a scroll that unrolls as it comes into view
          (app.js / styles.css "scroll cards"). Same content, ids pattern and
          order as papercut's family cards. -->
@@ -364,7 +559,7 @@
             <div class="royale-scroll__window">
                 <div class="royale-scroll__sheet">
                     <p class="royale-scroll__shloka">॥ માતૃ દેવો ભવ । પિતૃ દેવો ભવ ॥</p>
-                    <h2 class="royale-scroll__name" id="ryGroomCardName">ચિ. ધાર્મિક પાંચાણી</h2>
+                    <h2 class="royale-scroll__name" id="ryGroomCardName">ચિ. ધાર્મિક</h2>
 
                     <p class="royale-scroll__block">
                         <span class="royale-scroll__rel" id="ryGroomRelLabel">સુપુત્ર</span>
@@ -408,7 +603,7 @@
             <div class="royale-scroll__window">
                 <div class="royale-scroll__sheet">
                     <p class="royale-scroll__shloka">॥ યા દેવી સર્વભૂતેષુ લક્ષ્મીરૂપેણ સંસ્થિતા ॥</p>
-                    <h2 class="royale-scroll__name" id="ryBrideCardName">ચિ. નિશા બાબરીયા</h2>
+                    <h2 class="royale-scroll__name" id="ryBrideCardName">ચિ. નિશા</h2>
 
                     <p class="royale-scroll__block">
                         <span class="royale-scroll__rel" id="ryBrideRelLabel">સુપુત્રી</span>
@@ -805,199 +1000,6 @@
         </div>
     </section>
 
-    <!-- The ceremonies, on the arched cards of media/ceremony_card.svg: one
-         under the other on a phone, three across on a desktop. ceremonies.js
-         fills each date and time from the same wedding date the reveal above
-         uses, moved by the offsets below. -->
-    <!-- The shape of a ceremony card's cream panel, in 0-1 units so it scales
-         with the card: what keeps each illustration inside the arch (see
-         .ryc-card__artwell in styles.css). -->
-    <svg class="ryc-defs" aria-hidden="true" focusable="false" width="0" height="0">
-        <defs>
-            <clipPath id="ryCeremonyPanel" clipPathUnits="objectBoundingBox">
-                <path
-                    d="M0.50047 0.0716 C0.5067 0.07833 0.52707 0.09459 0.55866 0.10578 C0.58899 0.11652 0.59364 0.14244 0.59213 0.15549 H0.59352 C0.65435 0.15549 0.70366 0.19235 0.70366 0.23782 C0.70366 0.24823 0.70107 0.25819 0.69635 0.26736 C0.78331 0.26859 0.85329 0.32166 0.85329 0.38695 C0.85329 0.40617 0.84722 0.42434 0.83644 0.44043 C0.87135 0.45545 0.89485 0.48361 0.89485 0.51588 V0.91356 H0.10515 V0.51588 C0.10515 0.48361 0.12865 0.45545 0.16356 0.44043 C0.15278 0.42434 0.14671 0.40617 0.14671 0.38695 C0.14671 0.32166 0.21669 0.26859 0.30364 0.26736 C0.29893 0.25819 0.29634 0.24823 0.29634 0.23782 C0.29634 0.19235 0.34565 0.15549 0.40648 0.15549 H0.40882 C0.4073 0.14244 0.41195 0.11652 0.44228 0.10578 C0.47387 0.09459 0.49423 0.07833 0.50047 0.0716 Z" />
-            </clipPath>
-        </defs>
-    </svg>
-
-    <section class="royale-ceremonies" id="ceremonies" aria-label="Ceremonies">
-        <h2 class="ryc-title">॥ માંગલિક પ્રસંગોત્સવ ॥</h2>
-
-        <div class="ryc-grid">
-            <article class="ryc-card" data-offset="-2" data-time="20:00">
-                <div class="ryc-card__inner">
-                    <div class="ryc-card__artwell">
-                        <img class="ryc-card__art" src="media/haldi.webp" alt="" aria-hidden="true"
-                            loading="lazy" decoding="async">
-                    </div>
-                    <h3 class="ryc-card__name">ગીત</h3>
-                    <div class="ryc-card__foot">
-                        <div class="ryc-card__where">
-                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ</p>
-                            <a class="ryc-card__map"
-                                href="https://www.google.com/maps/search/?api=1&query=21.828735,71.482394"
-                                target="_blank" rel="noopener" aria-label="Geet venue on the map">
-                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
-                            </a>
-                        </div>
-                        <div class="ryc-card__when">
-                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>બુધવાર, ૨૭ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૬ ને બુધવાર)</span></span></div>
-                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>રાત્રે ૦૮:૦૦ કલાકે</span></div>
-                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. રમીલાબેન મગનભાઈ</span></div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-
-            <article class="ryc-card" data-offset="-1" data-time="06:00">
-                <div class="ryc-card__inner">
-                    <div class="ryc-card__artwell">
-                        <img class="ryc-card__art" src="media/ring_ceremony.webp" alt="" aria-hidden="true" loading="lazy"
-                            decoding="async">
-                    </div>
-                    <h3 class="ryc-card__name">મંડપ મુહૂર્ત</h3>
-                    <div class="ryc-card__foot">
-                        <div class="ryc-card__where">
-                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ</p>
-                            <a class="ryc-card__map"
-                                href="https://www.google.com/maps/search/?api=1&query=21.828735,71.482394"
-                                target="_blank" rel="noopener" aria-label="Mandap Muhurt venue on the map">
-                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
-                            </a>
-                        </div>
-                        <div class="ryc-card__when">
-                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>ગુરુવાર, ૨૮ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૭ ને ગુરૂવાર)</span></span></div>
-                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>સવારે ૦૬:૦૦ કલાકે</span></div>
-                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. લલીતાબેન મુકેશભાઈ</span></div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-
-            <article class="ryc-card" data-offset="-1" data-time="11:00">
-                <div class="ryc-card__inner">
-                    <div class="ryc-card__artwell">
-                        <img class="ryc-card__art" src="media/reception.webp" alt="" aria-hidden="true" loading="lazy"
-                            decoding="async">
-                    </div>
-                    <h3 class="ryc-card__name">સ્વરૂચિ ભોજન</h3>
-                    <div class="ryc-card__foot">
-                        <div class="ryc-card__where">
-                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ</p>
-                            <a class="ryc-card__map"
-                                href="https://www.google.com/maps/search/?api=1&query=21.828735,71.482394"
-                                target="_blank" rel="noopener" aria-label="Bhojan venue on the map">
-                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
-                            </a>
-                        </div>
-                        <div class="ryc-card__when">
-                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>ગુરુવાર, ૨૮ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૭ ને ગુરૂવાર)</span></span></div>
-                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>બપોરે ૧૧:૦૦ કલાકે</span></div>
-                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. ઇલાબેન હિંમતભાઈ</span></div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <img class="ryc-divider ryc-divider--row" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy"
-                decoding="async">
-
-            <article class="ryc-card" data-offset="-1" data-time="21:00">
-                <div class="ryc-card__inner">
-                    <div class="ryc-card__artwell">
-                        <img class="ryc-card__art" src="media/sangeet.webp" alt="" aria-hidden="true" loading="lazy"
-                            decoding="async">
-                    </div>
-                    <h3 class="ryc-card__name">દાંડીયા રાસ</h3>
-                    <div class="ryc-card__foot">
-                        <div class="ryc-card__where">
-                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ</p>
-                            <a class="ryc-card__map"
-                                href="https://www.google.com/maps/search/?api=1&query=21.828735,71.482394"
-                                target="_blank" rel="noopener" aria-label="Dandiya Raas venue on the map">
-                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
-                            </a>
-                        </div>
-                        <div class="ryc-card__when">
-                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>ગુરુવાર, ૨૮ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૭ ને ગુરૂવાર)</span></span></div>
-                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>રાત્રે ૦૯:૦૦ કલાકે</span></div>
-                            <div class="ryc-card__host-row"><span class="ryc-card__host">કુ. હેમાંગી પાંચાણી</span></div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-
-            <article class="ryc-card" data-offset="0" data-time="06:00">
-                <div class="ryc-card__inner">
-                    <div class="ryc-card__artwell">
-                        <img class="ryc-card__art" src="media/ceremony_ring.webp" alt="" aria-hidden="true" loading="lazy"
-                            decoding="async">
-                    </div>
-                    <h3 class="ryc-card__name">જાન પ્રસ્થાન</h3>
-                    <div class="ryc-card__foot">
-                        <div class="ryc-card__where">
-                            <p class="ryc-card__venue">સ્થળ: અમારું નિવાસ સ્થાન થી શેડુભાર</p>
-                            <a class="ryc-card__map"
-                                href="https://www.google.com/maps/search/?api=1&amp;query=Shedubhar"
-                                target="_blank" rel="noopener" aria-label="Jaan Prasthan venue on the map">
-                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
-                            </a>
-                        </div>
-                        <div class="ryc-card__when">
-                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>શુક્રવાર, ૨૯ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૮ ને શુક્રવાર)</span></span></div>
-                            <div class="ryc-card__time-row"><span class="ryc-card__time ryc-card__time--long" data-time>વહેલી સવારે ૦૬:૦૦ કલાકે શેડુભાર મુકામે પ્રસ્થાન કરશે</span></div>
-                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. પુષ્પાબેન નીતીનભાઈ</span></div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-
-            <article class="ryc-card" data-offset="0" data-time="12:05">
-                <div class="ryc-card__inner">
-                    <div class="ryc-card__artwell">
-                        <img class="ryc-card__art" src="media/vivaah.webp" alt="" aria-hidden="true" loading="lazy"
-                            decoding="async">
-                    </div>
-                    <h3 class="ryc-card__name">શુભ લગ્ન વિધિ (હસ્તમેળાપ)</h3>
-                    <div class="ryc-card__foot">
-                        <div class="ryc-card__where">
-                            <p class="ryc-card__venue">લગ્ન સ્થળ: શેડુભાર</p>
-                            <a class="ryc-card__map"
-                                href="https://www.google.com/maps/search/?api=1&amp;query=Shedubhar"
-                                target="_blank" rel="noopener" aria-label="Vivaah venue on the map">
-                                <img src="media/location.svg" alt="" aria-hidden="true" loading="lazy" decoding="async">
-                            </a>
-                        </div>
-                        <div class="ryc-card__when">
-                            <div class="ryc-card__date-row"><span class="ryc-card__date" data-date>શુક્રવાર, ૨૯ જાન્યુઆરી ૨૦૨૭ <span class="ryc-card__tithi">(પોષ વદ ૮ ને શુક્રવાર)</span></span></div>
-                            <div class="ryc-card__time-row"><span class="ryc-card__time" data-time>બપોરે ૧૨:૦૫ કલાકે</span></div>
-                            <div class="ryc-card__host-row"><span class="ryc-card__host">અ.સૌ. લલીતાબેન મુકેશભાઈ</span></div>
-                        </div>
-                    </div>
-                </div>
-            </article>
-
-            <img class="ryc-divider" src="media/divider2.png" alt="" aria-hidden="true" loading="lazy" decoding="async">
-        </div>
-
-
-
-        <!-- The torn band across the foot of the section: its solid middle
-             sits on the section's own bottom edge, so the tear bites into
-             the maroon above and into the cream below. -->
-        <img class="ry-tear ry-tear--bottom" src="media/section_divider.svg" alt="" aria-hidden="true" loading="lazy"
-            decoding="async">
-    </section>
-
     <!-- The compliments and the note, on the same scrolls as the family cards
          and unrolling the same way - as papercut's reuse its family card. Same
          content and ids pattern as papercut's. -->
@@ -1312,8 +1314,8 @@
                     <img src="media/ganesha.svg" alt="Ganesha" class="royale-wishes__ganesha" width="44" height="44"
                         loading="lazy">
                 </div>
-                <h2 class="royale-wishes__title">શુભેચ્છા અને આશીર્વાદ સંદેશ</h2>
-                <p class="royale-wishes__subtitle">નવદંપતી ચિ. ધાર્મિક &amp; ચિ. નિશા માટે આપના સ્નેહભર્યા આશીર્વાદ</p>
+                <h2 class="royale-wishes__title">આમંત્રણ પુષ્ટિ (OK)</h2>
+                <p class="royale-wishes__subtitle">આ ડિજિટલ કાર્ડ વાંચી આપનું શુભ નામ લખી OK બટન દબાવી કન્ફર્મ કરવા નમ્ર વિનંતી</p>
                 <div class="royale-wishes__divider">
                     <span class="royale-wishes__line"></span>
                     <span class="royale-wishes__motif">❦</span>
@@ -1330,39 +1332,19 @@
                             placeholder="દા.ત. રમેશભાઈ પટેલ" required autocomplete="name">
                     </div>
 
-                    <div class="royale-wishes__field">
-                        <label for="wishPhone" class="royale-wishes__label">
-                            <span class="royale-wishes__icon">📞</span> ૧૦ આંકડાનો મોબાઈલ નંબર <span
-                                class="royale-wishes__req">*</span>
-                        </label>
-                        <input type="tel" id="wishPhone" name="wishPhone" class="royale-wishes__input"
-                            placeholder="દા.ત. 9876543210" required pattern="[0-9]{10}" maxlength="15"
-                            autocomplete="tel">
-                    </div>
-
-                    <div class="royale-wishes__field">
-                        <label for="wishMessage" class="royale-wishes__label">
-                            <span class="royale-wishes__icon">✍️</span> શુભેચ્છા અને આશીર્વાદ સંદેશ <span
-                                class="royale-wishes__req">*</span>
-                        </label>
-                        <textarea id="wishMessage" name="wishMessage" class="royale-wishes__textarea" rows="4"
-                            placeholder="નવદંપતીને તમારા હૃદયપૂર્વકના આશીર્વાદ અને શુભેચ્છાઓ અહીં લખો..."
-                            required></textarea>
-                    </div>
-
                     <button type="submit" id="ryWishSubmitBtn" class="royale-wishes__btn">
                         <span class="royale-wishes__btn-inner">
-                            <span id="ryWishBtnText">આશીર્વાદ અને શુભેચ્છા મોકલો</span>
-                            <span class="royale-wishes__btn-icon">💌</span>
+                            <span id="ryWishBtnText">OK — કન્ફર્મ કરો</span>
+                            <span class="royale-wishes__btn-icon">✓</span>
                         </span>
                     </button>
                 </form>
 
                 <div id="ryWishSuccess" class="royale-wishes__success" hidden>
                     <div class="royale-wishes__success-icon">✨🙏✨</div>
-                    <h3 class="royale-wishes__success-title">॥ આપનો ખૂબ ખૂબ આભાર ॥</h3>
-                    <p id="ryWishSuccessMsg" class="royale-wishes__success-text">આપના સ્નેહભર્યા આશીર્વાદ ધાર્મિક અને
-                        નિશા તથા પાંચાણી પરિવાર સુધી પહોંચી ગયા છે. આપનો હાર્દિક આભાર!</p>
+                    <h3 class="royale-wishes__success-title">॥ આપનો OK મેસેજ મળી ગયો છે ॥</h3>
+                    <p id="ryWishSuccessMsg" class="royale-wishes__success-text">આપની OK કન્ફર્મેશન ધાર્મિક અને
+                        નિશા તથા પાંચાણી પરિવાર સુધી પહોંચી ગઈ છે. આપનો હાર્દિક આભાર!</p>
                 </div>
             </div>
         </div>

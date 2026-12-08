@@ -233,7 +233,7 @@
     // off, so removing one is reversible.
     groomFamily: {
       enabled: true,
-      name: 'ચિ. ધાર્મિક પાંચાણી',
+      name: 'ચિ. ધાર્મિક',
       relLabel: 'સુપુત્ર',
       parentA: 'શ્રી મુકેશભાઈ જેરામભાઈ પાંચાણી',
       parentB: 'અ.સૌ. લલિતાબેન પાંચાણી',
@@ -244,7 +244,7 @@
     },
     brideFamily: {
       enabled: true,
-      name: 'ચિ. નિશા બાબરીયા',
+      name: 'ચિ. નિશા',
       relLabel: 'સુપુત્રી',
       parentA: 'શ્રી પ્રવિણભાઈ કડવાભાઈ બાબરીયા',
       parentB: 'અ.સૌ. મનીષાબેન બાબરીયા',

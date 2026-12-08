@@ -2101,7 +2101,7 @@ body::before {
   grid-template-columns: minmax(0, 1fr);
   justify-items: center;
   /* Enough room above the title for the corners to sit clear of it. */
-  padding: calc(var(--corner-w) * 0.948 + clamp(12px, 3vw, 28px)) 24px clamp(48px, 9vw, 120px);
+  padding: calc(var(--corner-w) * 0.948 + clamp(18px, 3.5vw, 36px)) 24px clamp(48px, 9vw, 120px);
   background-color: #45021c;
 }
 
@@ -2237,7 +2237,7 @@ body::before {
   .royale-ceremonies {
     --corner-w: min(30%, 380px);
 
-    padding-top: clamp(28px, 4vw, 64px);
+    padding-top: clamp(44px, 5.2vw, 78px);
   }
 }
 
@@ -2501,6 +2501,16 @@ body::before {
   opacity: 1;
 }
 
+.ryc-card__time--long {
+  max-width: 100%;
+  white-space: normal;
+  text-wrap: balance;
+  font-size: clamp(10.5px, 3.2cqw, 12.8px);
+  line-height: 1.25;
+  padding: 4px 12px;
+  border-radius: 12px;
+}
+
 .ryc-card__host-row {
   width: 100%;
   display: flex;
@@ -2554,7 +2564,7 @@ body::before {
 @media (max-width: 899px) {
   .royale-ceremonies {
     --corner-w: clamp(40px, 14vw, 80px);
-    padding: clamp(24px, 5vw, 44px) clamp(8px, 2.5vw, 16px);
+    padding: clamp(28px, 6vw, 48px) clamp(8px, 2.5vw, 16px) clamp(28px, 5.5vw, 48px);
     overflow-x: clip;
   }
 
@@ -2676,7 +2686,7 @@ body::before {
   .ryc-card__venue {
     grid-column: 1 / -1;
     grid-row: 1;
-    font-size: clamp(9.5px, 4.5cqw, 12.5px) !important;
+    font-size: clamp(8.3px, 4.1cqw, 12.2px) !important;
     font-weight: 600;
     line-height: 1.22;
     letter-spacing: -0.01em;
@@ -2784,12 +2794,12 @@ body::before {
   }
 
   .ryc-card__time--long {
-    max-width: calc(100% - 48px) !important;
-    font-size: clamp(8.2px, 3.9cqw, 11px) !important;
-    padding: 4px clamp(6px, 2.2cqw, 10px) 5px !important;
+    max-width: calc(100% - 44px) !important;
+    font-size: clamp(7.4px, 3.45cqw, 10.2px) !important;
+    padding: 4px clamp(5px, 2cqw, 9px) 4px !important;
     border-radius: 10px;
     white-space: normal;
-    line-height: 1.18;
+    line-height: 1.2;
     text-wrap: balance;
   }
 
@@ -2917,8 +2927,8 @@ body::before {
   }
 
   .ryc-card__time--long {
-    font-size: 7.5px !important;
-    padding: 3.5px 5px 1.5px !important;
+    font-size: 7px !important;
+    padding: 3.5px 4px 3.5px !important;
   }
 }
 
@@ -5059,7 +5069,7 @@ body::before {
 
 .royale-wishes__container {
   width: 100%;
-  max-width: 580px;
+  max-width: 500px;
   margin: 0 auto;
 }
 
@@ -5113,9 +5123,10 @@ body::before {
 
 .royale-wishes__subtitle {
   margin: 0 0 14px;
-  font-family: var(--font-names), serif;
-  font-size: 16px;
-  font-style: italic;
+  font-family: "Noto Serif Gujarati", "Noto Sans Gujarati", serif;
+  font-size: 15px;
+  font-style: normal;
+  line-height: 1.5;
   color: #7a505b;
 }
 
@@ -5348,7 +5359,7 @@ body::before {
   box-sizing: border-box;
   width: 100%;
   max-width: 1360px;
-  margin: clamp(32px, 4.5vw, 56px) auto clamp(12px, 2vw, 24px);
+  margin: clamp(32px, 4.5vw, 56px) auto clamp(36px, 5vw, 68px);
   padding-inline: clamp(24px, 5.5vw, 80px);
   gap: 16px;
   position: relative;
@@ -5392,7 +5403,7 @@ body::before {
     justify-content: space-between;
     gap: 8px 16px;
     margin-top: clamp(24px, 6vw, 40px);
-    margin-bottom: 14px;
+    margin-bottom: clamp(28px, 6vw, 44px);
     padding-inline: 20px;
   }
 

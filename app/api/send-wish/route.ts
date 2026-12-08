@@ -5,10 +5,11 @@ import path from 'path';
 export async function POST(req: NextRequest) {
   try {
     const body = await req.json();
-    const { name, phone, message } = body;
+    const name = String(body.name || '').trim();
+    const message = String(body.message || 'OK — આ ડિજિટલ આમંત્રણ કાર્ડ વાંચી હાજરી કન્ફર્મ કરી છે.').trim();
 
-    if (!name || !phone || !message) {
-      return NextResponse.json({ error: 'All fields are required' }, { status: 400 });
+    if (!name) {
+      return NextResponse.json({ error: 'Name is required' }, { status: 400 });
     }
 
     const serviceId =
@@ -35,15 +36,11 @@ export async function POST(req: NextRequest) {
       from_email: 'wedding-wishes@dharmikpanchani.com',
       user_email: recipientEmail,
       reply_to: recipientEmail,
-      phone: phone,
-      number: phone,
-      contact_number: phone,
-      mobile: phone,
       message: message,
       user_message: message,
       message_html: message.replace(/\n/g, '<br>'),
-      subject: 'શુભ લગ્ન શુભેચ્છા અને આશીર્વાદ સંદેશ (ધાર્મિક & નિશા)',
-      title: 'પાંચાણી પરિવાર શુભ વિવાહ - આશીર્વાદ સંદેશ',
+      subject: `લગ્ન આમંત્રણ OK કન્ફર્મેશન — ${name} (ધાર્મિક & નિશા)`,
+      title: 'પાંચાણી પરિવાર શુભ વિવાહ - OK કન્ફર્મેશન',
       address: 'પાંચાણી પરિવાર રોયલ વેડિંગ (Panchani Royal Wedding)',
       event: 'ચિ. ધાર્મિક અને ચિ. નિશા શુભ વિવાહ પ્રસંગ',
     };
@@ -93,7 +90,6 @@ export async function POST(req: NextRequest) {
       }
       existingWishes.push({
         name,
-        phone,
         message,
         timestamp: new Date().toISOString(),
         emailSent,
