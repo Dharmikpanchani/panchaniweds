@@ -276,11 +276,11 @@
     // template folder; the dates are absolute (the editor re-spaces them when
     // the wedding date moves).
     ceremonies: [
-      { name: 'ગીત', art: 'media/haldi.webp', date: '2027-01-27', time: '21:00', timeLabel: 'રાત્રે ૦૯:૦૦ કલાકે', tithi: 'પોષ વદ ૬ ને બુધવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'રમીલાબેન મગનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
-      { name: 'મંડપ મુહૂર્ત', art: 'media/ring_ceremony.webp', date: '2027-01-28', time: '07:00', timeLabel: 'સવારે ૦૭:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'લલીતાબેન મુકેશભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'ગીત', art: 'media/haldi.webp', date: '2027-01-27', time: '20:00', timeLabel: 'રાત્રે ૦૮:૦૦ કલાકે', tithi: 'પોષ વદ ૬ ને બુધવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'રમીલાબેન મગનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'મંડપ મુહૂર્ત', art: 'media/ring_ceremony.webp', date: '2027-01-28', time: '06:00', timeLabel: 'સવારે ૦૬:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'લલીતાબેન મુકેશભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
       { name: 'સ્વરૂચિ ભોજન', art: 'media/reception.webp', date: '2027-01-28', time: '11:00', timeLabel: 'બપોરે ૧૧:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'ઇલાબેન હિંમતભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
       { name: 'દાંડીયા રાસ', art: 'media/sangeet.webp', date: '2027-01-28', time: '21:00', timeLabel: 'રાત્રે ૦૯:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'કુ. હેમાંગી પાંચાણી', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
-      { name: 'જાન પ્રસ્થાન', art: 'media/ceremony_ring.webp', date: '2027-01-29', time: '06:00', timeLabel: 'સવારે ૦૬:૦૦ કલાકે શેડુભાર મુકામે પ્રસ્થાન કરશે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન થી શેડુભાર', host: 'પુષ્પાબેન નીતીનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
+      { name: 'જાન પ્રસ્થાન', art: 'media/ceremony_ring.webp', date: '2027-01-29', time: '06:00', timeLabel: 'વહેલી સવારે ૦૬:૦૦ કલાકે શેડુભાર મુકામે પ્રસ્થાન કરશે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન થી શેડુભાર', host: 'પુષ્પાબેન નીતીનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
       { name: 'શુભ લગ્ન વિધિ (હસ્તમેળાપ)', art: 'media/vivaah.webp', date: '2027-01-29', time: '12:05', timeLabel: 'બપોરે ૧૨:૦૫ કલાકે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'લગ્ન સ્થળ: શેડુભાર', host: 'લલીતાબેન મુકેશભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
     ],
 
@@ -358,9 +358,15 @@
       bhanej: [
         'શ્રી દિપેશ કૌશીકકુમાર પટેલ',
         'શ્રી દક્ષ કૌશીકકુમાર પટેલ',
-        'નિલેશ રમેશભાઈ શીંગાળા',
+        'સ્વ. નિલેશ રમેશભાઈ શીંગાળા',
         'શ્રી પ્રિયમ ધર્મેશભાઈ પોશીયા',
         'શ્રી વિર રાહુલભાઈ જોગાણી',
+      ],
+      lunvantiLead: ':: લુણવંતી ::',
+      lunvanti: [
+        'અ.સૌ. ચિતલબેન રાહુલભાઈ જોગાણી',
+        'અ.સૌ. હેતલબેન ધર્મેશભાઈ પોશિયા',
+        'કું. હેમાંગી',
       ],
       mosalLead: ':: મોસાળ પક્ષ (કેરાળા) ::',
       mosal: [
@@ -384,7 +390,7 @@
       familyRight: [
         'શ્રી દિપેશ કૌશીકકુમાર પટેલ',
         'શ્રી દક્ષ કૌશીકકુમાર પટેલ',
-        'નિલેશ રમેશભાઈ શીંગાળા',
+        'સ્વ. નિલેશ રમેશભાઈ શીંગાળા',
         'શ્રી પ્રિયમ ધર્મેશભાઈ પોશીયા',
         'શ્રી વિર રાહુલભાઈ જોગાણી',
         'શ્રી કનુભાઈ પોપટભાઈ કિકાણી',

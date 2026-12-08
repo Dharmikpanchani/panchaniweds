@@ -662,6 +662,12 @@
         '<div class="royale-family-col">' + bCol2.map(function (n) { return '<p class="royale-family-item">' + esc(n) + '</p>'; }).join('') + '</div>';
     }
 
+    const lunvantiBox = $('ryLunvantiGrid');
+    const lunvantiNames = (cfg.note && cfg.note.lunvanti) || [];
+    if (lunvantiBox && lunvantiNames.length) {
+      lunvantiBox.innerHTML = lunvantiNames.map(function (n) { return '<p class="royale-family-item">' + esc(n) + '</p>'; }).join('');
+    }
+
     const mosalBox = $('ryMosalGrid');
     const mosalNames = (cfg.note && cfg.note.mosal) || [];
     if (mosalBox && mosalNames.length) {
