@@ -90,19 +90,19 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/media/mandap_dusk.webp",
-        width: 1200,
-        height: 630,
-        alt: "ધાર્મિક અને નિશા શુભ વિવાહ મંડપ - પાંચાણી પરિવાર",
+        url: "/media/og_logo.png",
+        width: 512,
+        height: 512,
+        alt: "શ્રી ગણેશાય નમઃ • પાંચાણી પરિવાર શુભ લગ્ન નિમંત્રણ લોગો",
       },
     ],
   },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
     title: "॥ શુભ લગ્ન નિમંત્રણ ॥ ચિ. ધાર્મિક & ચિ. નિશા | પાંચાણી પરિવાર",
     description:
       "શ્રી ગણેશાય નમઃ । અમારા આંગણે રૂડા અવસરના વધામણાં છે. ૨૮ અને ૨૯ જાન્યુઆરી ૨૦૨૭ - પાંચાણી પરિવાર.",
-    images: ["/media/mandap_dusk.webp"],
+    images: ["/media/og_logo.png"],
     creator: "@PanchaniWedding",
   },
   category: "Wedding & Celebration",
