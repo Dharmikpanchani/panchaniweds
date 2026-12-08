@@ -1,5 +1,5 @@
 // Service Worker for Panchani Royal Wedding PWA
-const CACHE_NAME = 'panchani-wedding-v65';
+const CACHE_NAME = 'panchani-wedding-v66';
 const PRECACHE_ASSETS = [
   './',
   './index.html',
