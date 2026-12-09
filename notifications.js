@@ -139,15 +139,19 @@
       });
   }
 
+  let dismissedInCurrentView = false;
+
   // Create UI prompt banner if user hasn't enabled notifications yet
   function createNotificationBanner() {
     if (document.getElementById('ryNotificationBanner')) return;
-    if (sessionStorage.getItem('ry_notif_dismissed')) return;
+    if (dismissedInCurrentView) return;
     if (!('Notification' in window)) return;
-    if (Notification.permission === 'granted' || Notification.permission === 'denied') return;
+    if (Notification.permission === 'granted') return;
 
     const daysLeft = getDaysLeft();
     if (daysLeft > NOTIFICATION_THRESHOLD_DAYS) return;
+
+    const isDenied = Notification.permission === 'denied';
 
     const banner = document.createElement('div');
     banner.id = 'ryNotificationBanner';
@@ -157,9 +161,15 @@
         '<span class="ry-notif-icon">🔔</span>' +
         '<div class="ry-notif-text">' +
           '<div class="ry-notif-title">લગ્ન કાઉન્ટડાઉન નોટિફિકેશન</div>' +
-          '<div class="ry-notif-sub">લગ્નના બાકી દિવસોના વધામણાં માટે નોટિફિકેશન શરૂ કરો</div>' +
+          '<div class="ry-notif-sub">' +
+            (isDenied
+              ? 'નોટિફિકેશન બંધ છે — ચાલુ કરવા બ્રાઉઝર સેટિંગ્સમાંથી Allow કરો'
+              : 'લગ્નના બાકી દિવસોના વધામણાં માટે નોટિફિકેશન શરૂ કરો') +
+          '</div>' +
         '</div>' +
-        '<button type="button" class="ry-notif-btn" id="ryNotifAllowBtn">શરૂ કરો</button>' +
+        '<button type="button" class="ry-notif-btn" id="ryNotifAllowBtn">' +
+          (isDenied ? 'રીત જુઓ' : 'શરૂ કરો') +
+        '</button>' +
         '<button type="button" class="ry-notif-close" id="ryNotifCloseBtn" aria-label="બંધ કરો">×</button>' +
       '</div>';
 
@@ -172,11 +182,17 @@
     const allowBtn = document.getElementById('ryNotifAllowBtn');
     if (allowBtn) {
       allowBtn.addEventListener('click', function () {
+        if (Notification.permission === 'denied') {
+          alert('તમારા બ્રાઉઝરમાં નોટિફિકેશન બ્લોક છે.\nચાલુ કરવા માટે બ્રાઉઝરના Address Bar માં 🔒/સેટિંગ્સ આઇકોન પર ક્લિક કરીને Notifications "Allow" કરો અને પેજ રિફ્રેશ કરો.');
+          return;
+        }
         Notification.requestPermission().then(function (perm) {
           if (perm === 'granted') {
             banner.classList.remove('is-visible');
             setTimeout(function () { banner.remove(); }, 400);
             registerFcmToken();
+          } else if (perm === 'denied') {
+            alert('નોટિફિકેશન Allow થયા નથી. કૃપા કરીને બ્રાઉઝર સેટિંગ્સમાંથી Notification Allow કરો.');
           }
         });
       });
@@ -185,9 +201,9 @@
     const closeBtn = document.getElementById('ryNotifCloseBtn');
     if (closeBtn) {
       closeBtn.addEventListener('click', function () {
+        dismissedInCurrentView = true;
         banner.classList.remove('is-visible');
         setTimeout(function () { banner.remove(); }, 400);
-        sessionStorage.setItem('ry_notif_dismissed', '1');
       });
     }
   }
