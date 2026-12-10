@@ -276,12 +276,12 @@
     // template folder; the dates are absolute (the editor re-spaces them when
     // the wedding date moves).
     ceremonies: [
-      { name: 'ગીત', art: 'media/haldi.webp', date: '2027-01-27', time: '20:00', timeLabel: 'રાત્રે ૦૮:૦૦ કલાકે', tithi: 'પોષ વદ ૬ ને બુધવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'અ.સૌ. રમીલાબેન મગનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'ગીત ગુંજન', art: 'media/haldi.webp', date: '2027-01-27', time: '20:00', timeLabel: 'રાત્રે ૦૮:૦૦ કલાકે', tithi: 'પોષ વદ ૬ ને બુધવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'અ.સૌ. રમીલાબેન મગનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
       { name: 'મંડપ મુહૂર્ત', art: 'media/ring_ceremony.webp', date: '2027-01-28', time: '06:00', timeLabel: 'સવારે ૦૬:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'અ.સૌ. લલીતાબેન મુકેશભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
-      { name: 'સ્વરૂચિ ભોજન', art: 'media/reception.webp', date: '2027-01-28', time: '11:00', timeLabel: 'બપોરે ૧૧:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'અ.સૌ. ઇલાબેન હિંમતભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
-      { name: 'દાંડીયા રાસ', art: 'media/sangeet.webp', date: '2027-01-28', time: '21:00', timeLabel: 'રાત્રે ૦૯:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'કુ. હેમાંગી પાંચાણી', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'ભોજન સમારંભ', art: 'media/reception.webp', date: '2027-01-28', time: '11:00', timeLabel: 'બપોરે ૧૧:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'અ.સૌ. ઇલાબેન હિંમતભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
+      { name: 'સાથે રમીશું રાસ', art: 'media/sangeet.webp', date: '2027-01-28', time: '21:00', timeLabel: 'રાત્રે ૦૯:૦૦ કલાકે', tithi: 'પોષ વદ ૭ ને ગુરૂવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન, રસનાળ', host: 'કુ. હેમાંગી પાંચાણી', mapUrl: 'https://www.google.com/maps/search/?api=1&query=21.828735,71.482394', enabled: true },
       { name: 'જાન પ્રસ્થાન', art: 'media/ceremony_ring.webp', date: '2027-01-29', time: '06:00', timeLabel: 'વહેલી સવારે ૦૬:૦૦ કલાકે શેડુભાર મુકામે પ્રસ્થાન કરશે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'સ્થળ: અમારું નિવાસ સ્થાન થી શેડુભાર', host: 'અ.સૌ. પુષ્પાબેન નીતીનભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
-      { name: 'શુભ લગ્ન વિધિ (હસ્તમેળાપ)', art: 'media/vivaah.webp', date: '2027-01-29', time: '12:05', timeLabel: 'બપોરે ૧૨:૦૫ કલાકે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'લગ્ન સ્થળ: શેડુભાર', host: 'અ.સૌ. લલીતાબેન મુકેશભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
+      { name: 'હસ્ત મેળાપ', art: 'media/vivaah.webp', date: '2027-01-29', time: '12:05', timeLabel: 'બપોરે ૧૨:૦૫ કલાકે', tithi: 'પોષ વદ ૮ ને શુક્રવાર', venue: 'લગ્ન સ્થળ: શેડુભાર', host: 'અ.સૌ. લલીતાબેન મુકેશભાઈ', mapUrl: 'https://www.google.com/maps/search/?api=1&query=Shedubhar', enabled: true },
     ],
 
     compliments: {
@@ -312,7 +312,7 @@
         'શ્રી પરેશભાઈ હિરજીભાઈ પાંચાણી',
         'શ્રી અલ્પેશભાઈ હિરજીભાઈ પાંચાણી',
       ],
-      footNote: 'માતૃશ્રી ઉજિ બા ના જય શ્રી કૃષ્ણ...',
+      footNote: 'અમારા માતૃશ્રી ઉજિ બા ના જય શ્રી કૃષ્ણ...',
       lines: [
         'સ્વ. માધવજીભાઈ મોહનભાઈ પાંચાણી',
         'સ્વ. સવજીભાઈ મોહનભાઈ પાંચાણી',
@@ -539,7 +539,7 @@
     return (params.get('to') || '').trim().slice(0, 80);
   }
 
-  const GUJ_DAYS = ['રવિવાર', 'સોમવાર', 'મંગળવાર', 'બુધવાર', 'ગુરુવાર', 'શુક્રવાર', 'શનિવાર'];
+  const GUJ_DAYS = ['રવિવાર', 'સોમવાર', 'મંગળવાર', 'બુધવાર', 'ગુરૂવાર', 'શુક્રવાર', 'શનિવાર'];
   const GUJ_MONTHS = ['જાન્યુઆરી', 'ફેબ્રુઆરી', 'માર્ચ', 'એપ્રિલ', 'મે', 'જૂન', 'જુલાઈ', 'ઓગસ્ટ', 'સપ્ટેમ્બર', 'ઓક્ટોબર', 'નવેમ્બર', 'ડિસેમ્બર'];
   const GUJ_DIGITS = { '0': '૦', '1': '૧', '2': '૨', '3': '૩', '4': '૪', '5': '૫', '6': '૬', '7': '૭', '8': '૮', '9': '૯' };
 
@@ -547,16 +547,16 @@
     return String(str).replace(/[0-9]/g, function (d) { return GUJ_DIGITS[d] || d; });
   }
 
-  // Gujarati date formatting: '2027-01-28', 'પોષ વદ-૭' -> 'ગુરુવાર, ૨૮ જાન્યુઆરી ૨૦૨૭ (પોષ વદ-૭)'
+  // Gujarati date formatting: '2027-01-28', 'પોષ વદ ૭ ને ગુરૂવાર' -> 'તા. ૨૮/૦૧/૨૦૨૭, ગુરૂવાર (પોષ વદ ૭ ને ગુરૂવાર)'
   function fmtDate(iso, tithi) {
     const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || '');
     if (!m) return '';
     const d = new Date(+m[1], +m[2] - 1, +m[3]);
     const dayName = GUJ_DAYS[d.getDay()] || '';
-    const monthName = GUJ_MONTHS[d.getMonth()] || '';
-    const dateNum = toGujDigits(d.getDate());
-    const yearNum = toGujDigits(d.getFullYear());
-    const base = `${dayName}, ${dateNum} ${monthName} ${yearNum}`;
+    const dd = toGujDigits(m[3]);
+    const mm = toGujDigits(m[2]);
+    const yyyy = toGujDigits(m[1]);
+    const base = `તા. ${dd}/${mm}/${yyyy}, ${dayName}`;
     return tithi ? `${base} (${tithi})` : base;
   }
 
